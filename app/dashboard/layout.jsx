@@ -76,7 +76,10 @@ export default function DashboardLayout({ children }) {
           </div>
           <nav className="flex gap-1 overflow-x-auto md:flex-col">
             {links.map((l) => {
-              const active = pathname === l.href || pathname.startsWith(l.href + "/");
+                           const isRoot = l.href.split("/").length <= 3;
+              const active = isRoot
+                ? pathname === l.href
+                : pathname === l.href || pathname.startsWith(l.href + "/");
               return (
                 <Link
                   key={l.href}

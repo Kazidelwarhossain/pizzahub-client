@@ -6,6 +6,7 @@ import { toast } from "sonner";
 import { authClient } from "../../../lib/auth-client";
 import { Skeleton } from "../../../components/ui/skeleton";
 import { btnPrimary } from "../../../lib/styles";
+import OrderForm from "../../../components/menu/OrderForm";
 
 export default function ItemDetailsPage() {
   const { id } = useParams();
@@ -18,6 +19,7 @@ export default function ItemDetailsPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [active, setActive] = useState(0);
+  const [showOrder, setShowOrder] = useState(false);
 
   useEffect(() => {
     if (isPending) return; // সেশন যাচাই শেষ না হওয়া পর্যন্ত অপেক্ষা (রিলোডে ভুল redirect এড়াতে)
@@ -66,7 +68,7 @@ export default function ItemDetailsPage() {
     user.role === "customer" ? (
       <button
         className={`${btnPrimary} w-full py-3 text-base sm:w-auto`}
-        onClick={() => toast.info("Order form comes in the next step")}
+        onClick={() => setShowOrder(true)}
       >
         Order Now
       </button>
@@ -132,6 +134,7 @@ export default function ItemDetailsPage() {
           <div className="mt-2">{orderPanel}</div>
         </div>
       </div>
+            {showOrder && <OrderForm item={item} onClose={() => setShowOrder(false)} />}
     </section>
   );
 }

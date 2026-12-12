@@ -14,6 +14,8 @@ export default function SignInPage() {
   const [loading, setLoading] = useState(false);
 
   const handleSubmit = async (e) => {
+        const redirect = new URLSearchParams(window.location.search).get("redirect");
+    router.push(redirect && redirect.startsWith("/") && !redirect.startsWith("//") ? redirect : "/dashboard");
     e.preventDefault();
     const fd = new FormData(e.currentTarget);
 

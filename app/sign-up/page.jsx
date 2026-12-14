@@ -9,6 +9,7 @@ import { Input } from "../../components/ui/input";
 import { Label } from "../../components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle } from "../../components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../../components/ui/select";
+import GoogleButton from "../../components/GoogleButton";
 
 export default function SignUpPage() {
   const router = useRouter();
@@ -93,11 +94,19 @@ export default function SignUpPage() {
             <Button type="submit" disabled={loading} className="w-full bg-red-600 hover:bg-red-700 text-white">
               {loading ? "Creating..." : "Sign Up"}
             </Button>
+                        <div className="flex items-center gap-3 text-xs text-muted-foreground">
+              <span className="h-px flex-1 bg-border" />
+              OR
+              <span className="h-px flex-1 bg-border" />
+            </div>
+            <GoogleButton />
             <p className="text-center text-sm">
               Already have an account?{" "}
               <Link href="/sign-in" className="text-red-600 font-medium hover:underline">Sign In</Link>
+           
             </p>
           </form>
+
         </CardContent>
       </Card>
     </section>

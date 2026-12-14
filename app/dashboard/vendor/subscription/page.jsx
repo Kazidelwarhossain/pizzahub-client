@@ -91,7 +91,7 @@ export default function Subscription() {
 
           <div className="overflow-x-auto rounded-2xl border bg-card shadow-sm">
             <table className="w-full text-left text-sm">
-              <thead className="bg-orange-50 text-xs uppercase text-muted-foreground">
+              <thead className="bg-orange-50 dark:bg-neutral-900 text-xs uppercase text-muted-foreground">
                 <tr>
                   <th className="px-4 py-3">Feature</th>
                   <th className="px-4 py-3">Free</th>

@@ -53,7 +53,7 @@ export default function OrderForm({ item, onClose }) {
         className="max-h-[90vh] w-full max-w-md space-y-4 overflow-y-auto rounded-2xl bg-background p-6 shadow-xl"
       >
         <h2 className="text-2xl font-bold text-red-700">Place Your Order</h2>
-        <div className="rounded-lg bg-orange-50 p-3 text-sm">
+        <div className="rounded-lg bg-orange-50 dark:bg-neutral-900 p-3 text-sm">
           <p className="font-semibold">{item.itemName}</p>
           <p className="text-muted-foreground">
             {item.vendor?.businessName || item.vendor?.name} · ৳{item.price}

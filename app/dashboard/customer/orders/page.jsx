@@ -4,6 +4,7 @@ import { toast } from "sonner";
 import { apiFetch } from "../../../../lib/api";
 import StatusBadge from "../../../../components/dashboard/StatusBadge";
 import { Skeleton } from "../../../../components/ui/skeleton";
+import OrderTimeline from "../../../../components/dashboard/OrderTimeline";
 
 export default function CustomerOrders() {
   const [orders, setOrders] = useState(null);
@@ -71,6 +72,7 @@ export default function CustomerOrders() {
                 <p className="text-xs text-muted-foreground">
                   Requested on {new Date(o.createdAt).toLocaleDateString()}
                 </p>
+                <OrderTimeline status={o.status} />
               </div>
               {o.status === "pending" && (
                 <div className="flex items-start">

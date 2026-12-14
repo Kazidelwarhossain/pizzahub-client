@@ -71,7 +71,7 @@ export default async function Home() {
       </section>
 
       {/* Pizza Categories */}
-      <section className="bg-orange-50">
+      <section className="bg-orange-50 dark:bg-neutral-900">
         <div className="mx-auto max-w-7xl px-4 py-16">
           <Reveal>
             <SectionTitle title="Pizza Categories" subtitle="Explore the menu by what you are craving." />
@@ -111,7 +111,7 @@ export default async function Home() {
       </section>
 
       {/* How PizzaHub Works */}
-      <section className="bg-orange-50">
+      <section className="bg-orange-50 dark:bg-neutral-900">
         <div className="mx-auto max-w-7xl px-4 py-16">
           <Reveal>
             <SectionTitle title="How PizzaHub Works" subtitle="Three simple steps to your next meal." />

@@ -8,7 +8,7 @@ import { Button } from "../../components/ui/button";
 import { Input } from "../../components/ui/input";
 import { Label } from "../../components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle } from "../../components/ui/card";
-
+import GoogleButton from "../../components/GoogleButton";
 export default function SignInPage() {
   const router = useRouter();
   const [loading, setLoading] = useState(false);
@@ -52,6 +52,12 @@ export default function SignInPage() {
             <Button type="submit" disabled={loading} className="w-full bg-red-600 hover:bg-red-700 text-white">
               {loading ? "Signing in..." : "Sign In"}
             </Button>
+                        <div className="flex items-center gap-3 text-xs text-muted-foreground">
+              <span className="h-px flex-1 bg-border" />
+              OR
+              <span className="h-px flex-1 bg-border" />
+            </div>
+            <GoogleButton />
             <p className="text-center text-sm">
               New to PizzaHub?{" "}
               <Link href="/sign-up" className="text-red-600 font-medium hover:underline">Sign Up</Link>

@@ -3,8 +3,8 @@
 PizzaHub is a role-based pizza ordering platform. Customers browse menus and place orders, vendors (restaurants) publish menu items and manage orders, and admins moderate users, menu items and transactions.
 
 - **Live site:** <https://pizzahub-client-teal.vercel.app>
-- **Client repo:** <আপনার client রিপোর লিংক>
-- **Server repo:** <আপনার server রিপোর লিংক>
+- **Client repo:** https://github.com/Kazidelwarhossain/pizzahub-client
+- **Server repo:** https://github.com/Kazidelwarhossain/pizzahub-server
 
 ## Features
 - **Customer:** browse, search, filter and sort menu; order with delivery date and address; track and cancel pending orders; order status timeline; dashboard stats
